@@ -44,15 +44,15 @@ Any subsequent operational use would require separate approval, restricted acces
 
 ## Project deliverables
 
-- [Complete Python analysis and modeling notebook](notebooks/employee_attrition_analysis.ipynb)
+- [Complete Python analysis and modeling notebook](employee_attrition_analysis.ipynb)
 
-- [Final executive presentation](presentation/final_presentation.pdf)
-- [Problem framing](reports/problem_framing.pdf)
-- [Model development and evaluation](reports/model_development_and_evaluation.pdf)
-- [Operationalization plan](reports/operationalization_plan.pdf)
-- [Team executive recommendation](reports/executive_recommendation.pdf)
-- [Individual executive decision brief by India Ehrhardt](reports/individual_executive_brief.pdf)
-- [Synthetic dataset](data/watson_healthcare_modified.csv)
+- [Final executive presentation](final_presentation.pdf)
+- [Problem framing](problem_framing.pdf)
+- [Model development and evaluation](model_development_and_evaluation.pdf)
+- [Operationalization plan](operationalization_plan.pdf)
+- [Team executive recommendation](executive_recommendation.pdf)
+- [Individual executive decision brief by India Ehrhardt](individual_executive_brief.pdf)
+- [Synthetic dataset](watson_healthcare_modified.csv)
 
 ## Individual perspective
 
@@ -60,8 +60,9 @@ India's individual executive brief proposes an aggregate-first approach to HR re
 
 ## Limitations and reproducibility
 
-The dataset is synthetic, predictor timing is unknown, and removing sensitive variables does not eliminate proxy bias. Real-world performance, retention improvements and ROI have not been established. Results above are reported from the original team evaluation. The original team notebook includes exploratory analysis and model training. Install dependencies with `pip install -r requirements.txt` from the repository root, then open the notebook in Jupyter and run cells in order from the notebooks directory. Original outputs are preserved; the adapted notebook has not been rerun to verify reproducibility.
+The dataset is synthetic, predictor timing is unknown, and removing sensitive variables does not eliminate proxy bias. Real-world performance, retention improvements and ROI have not been established. Results above are reported from the original team evaluation. The original team notebook includes exploratory analysis and model training. Install dependencies with `pip install -r requirements.txt` from the repository root, then open the notebook in Jupyter and run cells in order from the repository root. Original outputs are preserved; the adapted notebook has not been rerun to verify reproducibility.
 
 ## Contributors
 
 Hannah Werden, India Ehrhardt and Mj Cruz. Collaborative CIS 4070 capstone, Metropolitan State University of Denver, Fall 2026. The individual executive decision brief was authored by India Ehrhardt.
+
