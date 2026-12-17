@@ -8,11 +8,22 @@ This collaborative Business Intelligence capstone evaluates whether machine lear
 
 ## Dataset
 
-The [Employee Attrition for Healthcare dataset](https://www.kaggle.com/datasets/jpmiller/employee-attrition-for-healthcare) contains 1,676 synthetic employee records and 35 variables. The source license is documented as CC0 in the team framing report; current redistribution terms should be confirmed. Some attrition outcomes were modified to improve model performance, limiting real-world generalizability.
+The Employee Attrition for Healthcare dataset contains 1,676 synthetic employee records and 35 variables.
 
-- Retained: 1,477 (88.13%)
-- Attrition: 199 (11.87%)
-- Target: binary employee attrition (Yes/No)
+- Retained employees: 1,477 (88.13%)
+- Employee attrition: 199 (11.87%)
+- Target variable: Attrition (Yes/No)
+- Missing values: None identified
+- Dataset file: `watson_healthcare_modified.csv`
+
+### Data source
+
+- Dataset: [Employee Attrition for Healthcare](https://www.kaggle.com/datasets/jpmiller/employee-attrition-for-healthcare)
+- Published by: jpmiller on Kaggle
+- License: CC0 (Public Domain), as documented during project development
+- Data type: Synthetic employee and workplace data
+
+Some attrition outcomes were modified within the source dataset to improve model performance. This limits real-world generalizability and reinforces the need for validation using actual healthcare workforce data.
 
 ## Methodology
 
