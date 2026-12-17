@@ -36,6 +36,29 @@ Reported evaluation results at the standard classification threshold:
 
 The selected model identified 21 of 40 departures, missed 19 and incorrectly flagged seven employees. Recall and the consequences of missed departures were important considerations beyond accuracy. Overtime was an important predictor, but this does not establish causality.
 
+
+## Analytical visualizations
+
+### Feature importance
+
+Permutation importance evaluates how individual predictors contribute to logistic regression performance.
+
+![Logistic Regression Permutation Importance](logistic_permutation_importance.png)
+
+### Overtime and employee attrition
+
+Employees working overtime experienced higher observed attrition rates in the synthetic dataset.
+
+![Attrition Rate by Overtime Status](attrition_by_overtime.png)
+
+### Department-level analysis
+
+Comparing attrition rates across departments and overtime status illustrates how workforce analytics could support more targeted HR investigations.
+
+![Attrition Rate by Department and Overtime Status](attrition_by_department_overtime.png)
+
+These findings represent associations within synthetic data and do not establish causality.
+
 ## Business recommendation and governance
 
 The proposed six-month silent pilot would generate monthly predictions using actual employee data, compare predictions with observed departures, evaluate fairness and operational costs, and assess incremental value beyond existing HR practices. No individual employee follow-up would be triggered by pilot predictions.
